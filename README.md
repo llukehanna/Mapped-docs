@@ -1,8 +1,10 @@
 # Mapped
 
-> **Source is private.** This repository documents Mapped: what it does, how it is built, its design docs and its file structure ([STRUCTURE.md](STRUCTURE.md)). The code itself is not published. Live at [mapped.lukehanna.com](https://mapped.lukehanna.com) · Write-up at [lukehanna.com](https://lukehanna.com/work/mapped).
+> **Source is private.** This repository documents Mapped: what it does, how it is built, and its file structure ([STRUCTURE.md](STRUCTURE.md)). The code itself is not published. Live at [mapped.lukehanna.com](https://mapped.lukehanna.com) · Write-up at [lukehanna.com](https://lukehanna.com/work/mapped).
 
-How well do you know the map? Name every country, find them by clicking, or identify the highlighted one. Pick a topic: Countries, Flags (a flag, name its country), Capitals (a country, name its capital; or a capital, find its country) or Seas (55 oceans and seas). Live at [mapped.lukehanna.com](https://mapped.lukehanna.com).
+How well do you know the map? Name every country, find them by clicking, or identify the highlighted one. Pick a topic: Countries, Flags (a flag, name its country), Capitals (a country, name its capital; or a capital, find its country) or Seas (55 oceans and seas).
+
+![Naming the countries of the world in Mapped](.github/screenshot.webp)
 
 Anyone can play. Sign in with Google to save your games and get on the leaderboards.
 
